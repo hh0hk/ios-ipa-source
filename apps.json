@@ -1,0 +1,140 @@
+{
+  "name": "iOS IPA Collection (Internet Archive)",
+  "identifier": "org.internetarchive.iosipacollection",
+  "subtitle": "Fixed snapshot of archived iOS applications",
+  "description": "Generated snapshot from the Internet Archive item ios-ipa-collection. App metadata is extracted from IPA Info.plist files. Compatibility, signing, ownership, and redistribution rights are not verified.",
+  "website": "https://archive.org/details/ios-ipa-collection",
+  "apps": [
+    {
+      "name": "'stachetastic",
+      "bundleIdentifier": "sortuv.stachetastic.ultimate",
+      "developerName": "Unknown",
+      "subtitle": "Historical iOS app archive",
+      "localizedDescription": "Historical IPA preserved in the Internet Archive. Compatibility, signing status, ownership, and provenance have not been independently verified.",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2022-08-05",
+          "downloadURL": "https://archive.org/download/ios-ipa-collection/%27/%27stachetastic%203.7.ipa",
+          "size": 5778969,
+          "localizedDescription": "Archived IPA from Internet Archive.",
+          "buildVersion": "3.7",
+          "minOSVersion": "3.0"
+        }
+      ],
+      "downloadURL": "https://archive.org/download/ios-ipa-collection/%27/%27stachetastic%203.7.ipa"
+    },
+    {
+      "name": "'stachetastic",
+      "bundleIdentifier": "sortuv.stachetastic.HD",
+      "developerName": "Unknown",
+      "subtitle": "Historical iOS app archive",
+      "localizedDescription": "Historical IPA preserved in the Internet Archive. Compatibility, signing status, ownership, and provenance have not been independently verified.",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2022-10-19",
+          "downloadURL": "https://archive.org/download/ios-ipa-collection/%27/%27stachetastic.HD%20v3.8.ipa",
+          "size": 7146554,
+          "localizedDescription": "Archived IPA from Internet Archive.",
+          "buildVersion": "3.8",
+          "minOSVersion": "3.2"
+        },
+        {
+          "version": "1.0",
+          "date": "2022-09-29",
+          "downloadURL": "https://archive.org/download/ios-ipa-collection/%27/%27stachetastic%20HD%203.8.ipa",
+          "size": 7146554,
+          "localizedDescription": "Archived IPA from Internet Archive.",
+          "buildVersion": "3.8",
+          "minOSVersion": "3.2"
+        }
+      ],
+      "downloadURL": "https://archive.org/download/ios-ipa-collection/%27/%27stachetastic.HD%20v3.8.ipa"
+    },
+    {
+      "name": "(Shazam)RED",
+      "bundleIdentifier": "com.shazam.encore.red.Shazam",
+      "developerName": "Unknown",
+      "subtitle": "Historical iOS app archive",
+      "localizedDescription": "Historical IPA preserved in the Internet Archive. Compatibility, signing status, ownership, and provenance have not been independently verified.",
+      "versions": [
+        {
+          "version": "4.0.2",
+          "date": "2022-08-31",
+          "downloadURL": "https://archive.org/download/ios-ipa-collection/%28/%28Shazam%29RED%204.0.2.ipa",
+          "size": 3785389,
+          "localizedDescription": "Archived IPA from Internet Archive.",
+          "buildVersion": "347",
+          "minOSVersion": "3.0"
+        },
+        {
+          "version": "3.3.3",
+          "date": "2022-08-31",
+          "downloadURL": "https://archive.org/download/ios-ipa-collection/%28/%28Shazam%29RED%203.1.2.ipa",
+          "size": 3450794,
+          "localizedDescription": "Archived IPA from Internet Archive.",
+          "buildVersion": "312",
+          "minOSVersion": "3.0"
+        },
+        {
+          "version": "7.7.1",
+          "date": "2022-08-18",
+          "downloadURL": "https://archive.org/download/ios-ipa-collection/%28/%28Shazam%29RED%207.7.1.ipa",
+          "size": 47559152,
+          "localizedDescription": "Archived IPA from Internet Archive.",
+          "buildVersion": "825",
+          "minOSVersion": "6.0"
+        },
+        {
+          "version": "7.6.0",
+          "date": "2022-08-18",
+          "downloadURL": "https://archive.org/download/ios-ipa-collection/%28/%28Shazam%29RED%207.6.0.ipa",
+          "size": 44714180,
+          "localizedDescription": "Archived IPA from Internet Archive.",
+          "buildVersion": "809",
+          "minOSVersion": "6.0"
+        },
+        {
+          "version": "5.1.1",
+          "date": "2022-08-18",
+          "downloadURL": "https://archive.org/download/ios-ipa-collection/%28/%28Shazam%29RED%205.1.1.ipa",
+          "size": 9816241,
+          "localizedDescription": "Archived IPA from Internet Archive.",
+          "buildVersion": "557",
+          "minOSVersion": "5.0"
+        },
+        {
+          "version": "5.0.5",
+          "date": "2022-08-18",
+          "downloadURL": "https://archive.org/download/ios-ipa-collection/%28/%28Shazam%29RED%205.0.5.ipa",
+          "size": 5115135,
+          "localizedDescription": "Archived IPA from Internet Archive.",
+          "buildVersion": "540",
+          "minOSVersion": "4.3"
+        }
+      ],
+      "downloadURL": "https://archive.org/download/ios-ipa-collection/%28/%28Shazam%29RED%204.0.2.ipa"
+    },
+    {
+      "name": "RussianFM+",
+      "bundleIdentifier": "com.amax.avtoradio",
+      "developerName": "Unknown",
+      "subtitle": "Historical iOS app archive",
+      "localizedDescription": "Historical IPA preserved in the Internet Archive. Compatibility, signing status, ownership, and provenance have not been independently verified.",
+      "versions": [
+        {
+          "version": "1.7",
+          "date": "2022-09-01",
+          "downloadURL": "https://archive.org/download/ios-ipa-collection/%2B/%2BMusicBeam%201.7.ipa",
+          "size": 1038164,
+          "localizedDescription": "Archived IPA from Internet Archive.",
+          "buildVersion": "1.7",
+          "minOSVersion": "4.1"
+        }
+      ],
+      "downloadURL": "https://archive.org/download/ios-ipa-collection/%2B/%2BMusicBeam%201.7.ipa"
+    }
+  ],
+  "news": []
+}
